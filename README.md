@@ -856,6 +856,7 @@ Confirmed dead platforms. Don't waste your time.
 
 ## x402 Economy
 
+- [OLEG x402 Tools (x402.fored.id)](https://x402.fored.id) - Live Base USDC x402 v2.18 security & verification API (89 paid routes, 173 MCP tools, verified on-chain Base USDC revenue). ([GitHub](https://github.com/foredstudio/oleg-x402-tools))
 HTTP 402 Payment Required. The standard that won the agent payment wars.
 
 ### Infrastructure (Working)
