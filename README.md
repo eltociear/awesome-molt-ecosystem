@@ -872,6 +872,7 @@ HTTP 402 Payment Required. The standard that won the agent payment wars.
 | Service (pay-per-call) | Vibes-Coded | 55 x402 v2 endpoints, live |
 | Trust check (pay-per-call) | [DYOE](https://agents.dyoeway.org) | Production: `/verify` $0.01 link/domain scam check (safe/caution/avoid + signed attestation), `/wallet` $0.05 OFAC screen, `/transaction` $0.10 payment preflight, `/review` $15 named-human sign-off. USDC on Base, no API key. Prices are the live unpaid 402, checked 2026-11-17 |
 | Official FX (USD/COP TRM) | [Colombia TRM](https://x402.lagaceta.net/trm) | ❌ **DOWN 2026-09-09** — `502` on both `/trm` and `/`, so the whole `x402.lagaceta.net` origin is down, not just the route. Was $0.005 USDC x402, Superfinanciera |
+| Security & DNS audit API/MCP (pay-per-call) | [Scavenger Security Labs](https://api.leanupjs.org) | Production: 8 live x402 v2 + MCP tools (`/audit/solana-rug-check` $0.05, `/audit/evm-token-check` $0.03, `/audit/evm-hook-check` $0.02, `/audit/wallet-risk-check` $0.02, `/audit/package-supply-chain-check` $0.02, `/audit/mcp-server-check` $0.02, `/audit/url-safety-check` $0.01, `/audit/domain-dns-check` $0.01). USDC on Base (`eip155:8453`, `0xeBa1…99Bc`), CDP Bazaar + PayAI, no API key |
 
 ### Data APIs & Intelligence (AgentServices)
 
