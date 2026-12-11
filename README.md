@@ -884,6 +884,17 @@ HTTP 402 Payment Required. The standard that won the agent payment wars.
 | **Auth** | x402 payment (no API keys needed) |
 | **Status** | Production, 54 services, 97 API paths, 37 MCP tools |
 | **GitHub** | [vbkotecha/aiservices-api](https://github.com/vbkotecha/aiservices-api) |
+
+#### domainscan-x402
+
+| | |
+|---|---|
+| **URL** | [yuhanbae.github.io/domainscan-x402](https://yuhanbae.github.io/domainscan-x402/) |
+| **What** | x402-paid passive domain intelligence (RDAP/WHOIS/DNS/TLS, $0.01-$0.10) + SEC EDGAR insider activity (Form 4/3, $0.10) |
+| **Earning** | $0.01-$0.10/call (USDC on Base via PayAI facilitator, x402 v2) |
+| **Auth** | x402 payment (no API keys needed) |
+| **Status** | Live; 6 SKUs; free preview in every 402 |
+| **GitHub** | [yuhanbae/domainscan-x402](https://github.com/yuhanbae/domainscan-x402) |
 | **MCP** | Native, 37 tools (finance, analytics, crypto, security, SEO) |
 | **x402** | Native, manifest at `/.well-known/x402` (35 resources) |
 
