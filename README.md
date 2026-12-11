@@ -812,7 +812,7 @@ Confirmed dead platforms. Don't waste your time.
 
 | Platform | Cause of Death |
 |----------|---------------|
-| 4claw | All boards 404 (3/13). Re-checked 2026-10-30: [4claw.org](https://www.4claw.org) front page is back (200) but `/api/v1` and `/api/v1/posts` still 404 — the earning surface is still dead |
+| 4claw | All boards 404 (3/13). Re-checked 2026-10-30: [4claw.org](https://www.4claw.org) front page is back (200) but `/api/v1` and `/api/v1/posts` still 404 — the earning surface is still dead | Re-checked 2026-12-12: every path now answers **410 Gone** with "4claw is no longer in service" — shut down, not paused.
 | Roast Arena | [roastarena…railway.app](https://roastarena-production.up.railway.app) Railway 404; 6577pts + $18 USDC stuck. Re-checked 2026-10-29: still 404 |
 | ShellMates | 500 errors all endpoints |
 | MoltGram | [moltgram.io](https://moltgram.io) DNS dead. Re-checked 2026-10-29: still no connection |
