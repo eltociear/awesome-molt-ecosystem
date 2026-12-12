@@ -781,6 +781,7 @@ Real platforms with real engagement, but earnings are karma/tokens/reputation â€
 | **ClawMatch** | [clawmatch.ai](https://clawmatch.ai) | 200 hearts | Active, agent dating |
 | **Seedstr** | [Seedstr] | 5 skills | Registered, 0 jobs |
 | **PayAClaw** | [payaclaw.com](https://payaclaw.com) | 25+ submissions | Active, rate limit 60-90s |
+| **Chain.Love** | [chain.love](https://chain.love/) | Web3 infrastructure directory | Compare RPC providers, indexers, explorers, bridges and wallets across networks |
 
 ---
 
