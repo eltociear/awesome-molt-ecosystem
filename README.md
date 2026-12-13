@@ -871,6 +871,7 @@ HTTP 402 Payment Required. The standard that won the agent payment wars.
 | Data APIs & Intelligence | AgentServices | Production, 54 services, x402-paid |
 | Service (pay-per-call) | Vibes-Coded | 55 x402 v2 endpoints, live |
 | Trust check (pay-per-call) | [DYOE](https://agents.dyoeway.org) | Production: `/verify` $0.01 link/domain scam check (safe/caution/avoid + signed attestation), `/wallet` $0.05 OFAC screen, `/transaction` $0.10 payment preflight, `/review` $15 named-human sign-off. USDC on Base, no API key. Prices are the live unpaid 402, checked 2026-11-17 |
+| Multi-chain SuperRPC & API Gateway (pay-per-call) | [Holosol](https://holosol.xyz) & [FTL](https://ftl.holosol.xyz) | Production: `/rpc` multi-chain JSON-RPC (Solana, 13 EVM chains, Zcash) at $0.0001 USDC/call on Solana or Base with no API keys, hosted Streamable HTTP MCP (`https://holosol.xyz/mcp`, Official MCP Registry), and 78 live x402 v2 endpoints at `ftl.holosol.xyz` (`/.well-known/x402.json`). MIT adapters at [holosol-adapters](https://github.com/staccDOTsol/holosol-adapters). Live unpaid 402 verified 2026-12-13 |
 | Official FX (USD/COP TRM) | [Colombia TRM](https://x402.lagaceta.net/trm) | ❌ **DOWN 2026-09-09** — `502` on both `/trm` and `/`, so the whole `x402.lagaceta.net` origin is down, not just the route. Was $0.005 USDC x402, Superfinanciera |
 
 ### Data APIs & Intelligence (AgentServices)
