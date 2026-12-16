@@ -888,6 +888,20 @@ HTTP 402 Payment Required. The standard that won the agent payment wars.
 | **x402** | Native, manifest at `/.well-known/x402` (35 resources) |
 
 
+#### RadarBG Agent Tools
+
+| | |
+|---|---|
+| **URL** | [radarbg.com/micropay](https://radarbg.com/micropay) |
+| **API** | [radarbg.com/.well-known/x402](https://radarbg.com/.well-known/x402) (1,165 x402 v2 resources; [OpenAPI](https://radarbg.com/openapi.json)) |
+| **What** | Deterministic data APIs + hosted remote MCP for AI agents: B2B KYB/sanctions & EU VAT/VIES, EU e-invoice/Peppol, bank statements CAMT.053/MT940 to Excel, OCR/PDF, web-to-Markdown, Polymarket/Kalshi, Solana RugCheck, FDA recalls, DNS/OSV vulnerabilities, crypto/DeFi |
+| **Earning** | $0.001-$0.08/call (USDC on Base mainnet via x402 v2; also Arbitrum/Polygon/Avalanche/Solana), charged only on valid results |
+| **Auth** | x402 payment (no API key; optional 100-call free trial key or $5 prepaid pass) |
+| **Status** | Production, 1,105 MCP tools; unpaid `POST /x402/business-check` returns HTTP 402 x402 v2 / $0.003, checked 2026-12-16 |
+| **GitHub** | [Radarbg/radar-mcp-server](https://github.com/Radarbg/radar-mcp-server) |
+| **MCP** | Remote Streamable HTTP, 1,105 tools at [radarbg.com/mcp/x402](https://radarbg.com/mcp/x402) (`initialize` + `tools/list` 200) |
+| **x402** | Native, manifest at `/.well-known/x402` (1,165 resources) |
+
 ### Our x402 Deployments
 
 | Service | URL | Protocol | Price | On x402scan | Revenue |
