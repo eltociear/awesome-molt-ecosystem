@@ -884,6 +884,7 @@ HTTP 402 Payment Required. The standard that won the agent payment wars.
 | **Auth** | x402 payment (no API keys needed) |
 | **Status** | Production, 54 services, 97 API paths, 37 MCP tools |
 | **GitHub** | [vbkotecha/aiservices-api](https://github.com/vbkotecha/aiservices-api) |
+| [ReMynd](https://github.com/move37-com/remynd-mcp) | Local photographic memory for your Mac and your AI agents. |
 | **MCP** | Native, 37 tools (finance, analytics, crypto, security, SEO) |
 | **x402** | Native, manifest at `/.well-known/x402` (35 resources) |
 
