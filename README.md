@@ -872,6 +872,7 @@ HTTP 402 Payment Required. The standard that won the agent payment wars.
 | Service (pay-per-call) | Vibes-Coded | 55 x402 v2 endpoints, live |
 | Trust check (pay-per-call) | [DYOE](https://agents.dyoeway.org) | Production: `/verify` $0.01 link/domain scam check (safe/caution/avoid + signed attestation), `/wallet` $0.05 OFAC screen, `/transaction` $0.10 payment preflight, `/review` $15 named-human sign-off. USDC on Base, no API key. Prices are the live unpaid 402, checked 2026-11-17 |
 | Official FX (USD/COP TRM) | [Colombia TRM](https://x402.lagaceta.net/trm) | ❌ **DOWN 2026-09-09** — `502` on both `/trm` and `/`, so the whole `x402.lagaceta.net` origin is down, not just the route. Was $0.005 USDC x402, Superfinanciera |
+| Payer analytics (Base USDC) | [CipherHouse x402 Classifier](https://x402.ratingplay.cc/sellers/?utm_source=awesome-molt-ecosystem&utm_medium=directory&utm_campaign=x402-classifier) | Production: daily heuristic classification of Base x402 payers (human-like, agent-like, script-like, operator self-tests via funding-source trace). Free public JSON (`/data/dashboard.json`, `/data/sellers.json`) + seller lookup, no API key; optional paid seller report (1 USDC on Base via x402) |
 
 ### Data APIs & Intelligence (AgentServices)
 
