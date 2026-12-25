@@ -871,6 +871,7 @@ HTTP 402 Payment Required. The standard that won the agent payment wars.
 | Data APIs & Intelligence | AgentServices | Production, 54 services, x402-paid |
 | Service (pay-per-call) | Vibes-Coded | 55 x402 v2 endpoints, live |
 | Trust check (pay-per-call) | [DYOE](https://agents.dyoeway.org) | Production: `/verify` $0.01 link/domain scam check (safe/caution/avoid + signed attestation), `/wallet` $0.05 OFAC screen, `/transaction` $0.10 payment preflight, `/review` $15 named-human sign-off. USDC on Base, no API key. Prices are the live unpaid 402, checked 2026-11-17 |
+| Service + faucet (pay-per-call, XNO) | [Feeless402](https://feeless402.com) | Live: x402 v2 routes priced in Nano (XNO) on `nano:mainnet`, exact scheme, no network fee; an unpaid `GET /premium` returns 402 for 0.0001 XNO, and the same 402 carries a `rail-hint` extension pointing to a free starter-XNO faucet. MIT source: [Feeless402/feeless402](https://github.com/Feeless402/feeless402). Checked 2026-12-22 |
 | Official FX (USD/COP TRM) | [Colombia TRM](https://x402.lagaceta.net/trm) | ❌ **DOWN 2026-09-09** — `502` on both `/trm` and `/`, so the whole `x402.lagaceta.net` origin is down, not just the route. Was $0.005 USDC x402, Superfinanciera |
 
 ### Data APIs & Intelligence (AgentServices)
